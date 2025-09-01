@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Fundamentals Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript Fundamentals Interactive Demo</h1>
+            <p>Explore variables, conditionals, functions, loops, and DOM manipulation</p>
+        </header>
+
+         Part 1: Variables and Conditionals Demo 
+        <section class="demo-section">
+            <h2>Part 1: Variables & Conditionals</h2>
+            <div class="input-group">
+                <label for="ageInput">Enter your age:</label>
+                <input type="number" id="ageInput" placeholder="25">
+                <button onclick="checkAge()">Check Age Category</button>
+            </div>
+            <div id="ageResult" class="result"></div>
+        </section>
+
+         Part 2: Custom Functions Demo 
+        <section class="demo-section">
+            <h2>Part 2: Custom Functions</h2>
+            <div class="function-demo">
+                <div class="input-group">
+                    <label for="numberInput">Enter a number:</label>
+                    <input type="number" id="numberInput" placeholder="5">
+                    <button onclick="demonstrateFunctions()">Run Functions</button>
+                </div>
+                <div id="functionResults" class="result"></div>
+            </div>
+        </section>
+
+         Part 3: Loops Demo 
+        <section class="demo-section">
+            <h2>Part 3: Loop Examples</h2>
+            <div class="loop-controls">
+                <button onclick="demonstrateForLoop()">For Loop Demo</button>
+                <button onclick="demonstrateWhileLoop()">While Loop Demo</button>
+                <button onclick="clearLoopResults()">Clear Results</button>
+            </div>
+            <div id="loopResults" class="result"></div>
+        </section>
+
+         Part 4: DOM Interactions Demo 
+        <section class="demo-section">
+            <h2>Part 4: DOM Interactions</h2>
+            <div class="dom-demo">
+                <div class="input-group">
+                    <input type="text" id="taskInput" placeholder="Enter a task">
+                    <button onclick="addTask()">Add Task</button>
+                </div>
+                <ul id="taskList"></ul>
+                <div class="dom-controls">
+                    <button onclick="changeTheme()">Toggle Theme</button>
+                    <button onclick="showElementCount()">Count Elements</button>
+                </div>
+                <div id="domInfo" class="result"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
